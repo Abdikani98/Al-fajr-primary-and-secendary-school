@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Work Sans", sans-serif;
+
+  --color-primary: #073789;
+  --color-primary-container: #2b4fa1;
+  --color-on-primary-container: #b4c6ff;
+  --color-primary-fixed: #dae2ff;
+  --color-primary-fixed-dim: #b2c5ff;
+  --color-on-primary-fixed: #001848;
+  --color-on-primary-fixed-variant: #1b4294;
+
+  --color-secondary: #835400;
+  --color-secondary-container: #fdb242;
+  --color-on-secondary-container: #6e4600;
+  --color-[#fdb242]: #fdb242;
+  --color-[#073789]: #073789;
+  --color-secondary-fixed: #ffddb5;
+  --color-secondary-fixed-dim: #ffb956;
+  --color-on-secondary-fixed: #2a1800;
+  --color-on-secondary-fixed-variant: #633f00;
+
+  --color-tertiary: #00415a;
+  --color-tertiary-container: #005a7a;
+  --color-on-tertiary-container: #7ed1ff;
+  --color-tertiary-fixed: #c3e8ff;
+  --color-tertiary-fixed-dim: #7ad0ff;
+  --color-on-tertiary-fixed: #001e2c;
+  --color-on-tertiary-fixed-variant: #004c69;
+
+  --color-background: #f8f9fa;
+  --color-on-background: #191c1d;
+  --color-surface-dim: #d9dadb;
+  --color-surface-bright: #f8f9fa;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f4f5;
+  --color-surface-container: #edeeef;
+  --color-surface-container-high: #e7e8e9;
+  --color-surface-container-highest: #e1e3e4;
+  --color-on-surface-variant: #444651;
+  --color-outline-variant: #c4c6d3;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}

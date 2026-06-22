@@ -1,0 +1,6 @@
+{
+  "name": "Al-Fajr Primary & Intermediate School",
+  "description": "The official portal for Al-Fajr Primary & Intermediate School, featuring admissions, academic programs, and school history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
